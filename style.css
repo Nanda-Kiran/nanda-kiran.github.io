@@ -1,0 +1,43 @@
+body {
+  display: grid;
+  grid-template-columns: 31.25% 1fr;
+  gap: 5.4%;
+  width: 85%;
+  max-width: 1300px;
+  margin: min(14.2vw, 22vh, 218px) auto 2em;
+  font: clamp(18px, 2vw, 30px)/1.45 system-ui, sans-serif;
+}
+
+header img {
+  display: block;
+  width: 6.45em;
+  height: 6.45em;
+  object-fit: cover;
+  object-position: center 75%;
+  border-radius: 50%;
+}
+
+h1, h2 { margin: 0 0 0.6em; font-size: 1.6em; line-height: 1.2; letter-spacing: 0.02em; }
+.name { margin: 0.55em 0 0.5em; font-size: 1.4em; font-weight: bold; line-height: 1.2; letter-spacing: normal; }
+p, ul { margin: 0; padding: 0; }
+p, .author a { font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.5; }
+p + p { margin-top: 0.8em; }
+a { color: #0645dc; }
+
+ul { list-style: none; text-wrap: balance; }
+li + li { margin-top: 1.55em; }
+li a { font-size: 1.2em; letter-spacing: 0.04em; }
+time { display: block; font-size: 0.95em; letter-spacing: 0.015em; color: #626262; }
+
+.post h1 { margin-bottom: 0.25em; text-wrap: balance; }
+.post h2 { margin: 1.6em 0 0.6em; font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacing: normal; }
+.post time { margin-bottom: 1.4em; font-size: 0.8em; }
+.post p { max-width: 62ch; line-height: 1.65; text-wrap: pretty; }
+
+@media (max-width: 45rem) {
+  body { grid-template-columns: 1fr; gap: 2em; margin: 2em auto; }
+  li + li { margin-top: 1em; }
+  .author { display: grid; grid-template-columns: auto 1fr; column-gap: 1em; align-items: center; }
+  .author img { width: 3.5em; height: 3.5em; grid-row: span 2; }
+  .author .name { font-size: 1.1em; margin: 0; }
+}
